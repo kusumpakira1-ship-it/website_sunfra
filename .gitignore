@@ -1,0 +1,17 @@
+# Logs
+error_log
+**/error_log
+*.log
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Archives & FTP metadata
+*.zip
+.ftpquota
+**/.ftpquota
+
+# OS / Editor
+.DS_Store
+Thumbs.db
